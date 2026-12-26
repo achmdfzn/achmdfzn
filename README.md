@@ -1,55 +1,110 @@
 <p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
-  <img src="./assets/header-light.svg" alt="Achmad Fauzan. Web apps, security tooling, and video pipelines. Jakarta, Indonesia." width="100%">
+  <img src="./assets/header-light.svg" alt="FAUZAN spelled out in the squares of a contribution graph" width="100%">
 </picture>
 </p>
 
-Hi, I'm Fauzan, a developer in Jakarta. I mostly write TypeScript and Python. Lately that means a Next.js security middleware, a Discord bot with its own web dashboard, and a 2.5D animation studio that renders from code.
+# Hi, I'm Achmad Fauzan
 
-## Selected projects
+I'm a developer in Jakarta who builds web apps, security tooling, and video pipelines, mostly in TypeScript and Python.
 
-### [Hippocrates](https://github.com/achmdfzn/hippocrates)
+<p>
+<a href="https://www.linkedin.com/in/achmad-fauzan-813677425/"><img src="./assets/social-linkedin.svg" alt="LinkedIn" height="40"></a> <a href="https://www.instagram.com/ach.fznn"><img src="./assets/social-instagram.svg" alt="Instagram" height="40"></a> <a href="https://www.threads.com/@ach.fznn"><img src="./assets/social-threads.svg" alt="Threads" height="40"></a>
+</p>
 
-[![npm version](https://img.shields.io/npm/v/hippocrates-middleware?label=npm&color=0f766e)](https://www.npmjs.com/package/hippocrates-middleware) [![GitHub stars](https://img.shields.io/github/stars/achmdfzn/hippocrates?style=flat&label=stars&color=0f766e)](https://github.com/achmdfzn/hippocrates)
+## Languages
 
-Security middleware for the Next.js App Router. It scores each request in Redis, and instead of blocking a suspicious one, it answers `200 OK` with fake data so the sender can't tell they were caught.
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/tool-ts-dark.svg">
+  <img src="./assets/tool-ts-light.svg" alt="TypeScript" width="78">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/tool-py-dark.svg">
+  <img src="./assets/tool-py-light.svg" alt="Python" width="78">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/tool-js-dark.svg">
+  <img src="./assets/tool-js-light.svg" alt="JavaScript" width="78">
+</picture>
+</p>
 
-`TypeScript` `Next.js` `Redis` `Zod` `Python`
+## Frameworks and tools
 
-### [MotionForge Atelier](https://github.com/achmdfzn/motionforge-atelier)
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/tool-nextjs-dark.svg">
+  <img src="./assets/tool-nextjs-light.svg" alt="Next.js" width="78">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/tool-react-dark.svg">
+  <img src="./assets/tool-react-light.svg" alt="React" width="78">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/tool-tailwind-dark.svg">
+  <img src="./assets/tool-tailwind-light.svg" alt="Tailwind" width="78">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/tool-threejs-dark.svg">
+  <img src="./assets/tool-threejs-light.svg" alt="Three.js" width="78">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/tool-postgres-dark.svg">
+  <img src="./assets/tool-postgres-light.svg" alt="PostgreSQL" width="78">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/tool-prisma-dark.svg">
+  <img src="./assets/tool-prisma-light.svg" alt="Prisma" width="78">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/tool-redis-dark.svg">
+  <img src="./assets/tool-redis-light.svg" alt="Redis" width="78">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/tool-vitest-dark.svg">
+  <img src="./assets/tool-vitest-light.svg" alt="Vitest" width="78">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/tool-discord-dark.svg">
+  <img src="./assets/tool-discord-light.svg" alt="Discord" width="78">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/tool-blender-dark.svg">
+  <img src="./assets/tool-blender-light.svg" alt="Blender" width="78">
+</picture>
+</p>
 
-An animation studio in a repo. 2.5D characters stand in 3D sets built with Blender, and Remotion and Three.js render the shots into vertical shorts or widescreen episodes.
+## Projects
 
-`TypeScript` `Remotion` `Three.js` `React` `Python`
+<p>
+<a href="https://github.com/achmdfzn/hippocrates"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/card-hippocrates-dark.svg">
+  <img src="./assets/card-hippocrates-light.svg" alt="Hippocrates. Next.js security middleware that answers suspicious requests with fake data, so the sender can’t tell they were caught." width="400">
+</picture></a>
+<a href="https://github.com/achmdfzn/motionforge-atelier"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/card-motionforge-dark.svg">
+  <img src="./assets/card-motionforge-light.svg" alt="MotionForge Atelier. A 2.5D animation studio in a repo: characters in Blender sets, rendered from code with Remotion and Three.js." width="400">
+</picture></a>
+<a href="https://github.com/achmdfzn/botfinch"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/card-finch-dark.svg">
+  <img src="./assets/card-finch-light.svg" alt="Finch. A Discord bot for moderation, leveling, economy, and giveaways, configured per server from its own web dashboard." width="400">
+</picture></a>
+<a href="https://github.com/achmdfzn/karangtaruna"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/card-karangtaruna-dark.svg">
+  <img src="./assets/card-karangtaruna-light.svg" alt="Karang Taruna. A website for an Indonesian youth organization, built together with other contributors." width="400">
+</picture></a>
+</p>
 
-### [Finch](https://github.com/achmdfzn/botfinch)
-
-A Discord bot for moderation, leveling, economy, giveaways, and reaction roles, configured per server from a web dashboard. [Visit the site](https://botfinch.vercel.app)
-
-`Python` `discord.py` `Next.js` `PostgreSQL`
-
-### [Karang Taruna](https://github.com/achmdfzn/karangtaruna)
-
-A website for an Indonesian neighborhood youth organization, built with other contributors. [Visit the site](https://karangtaruna-five.vercel.app)
-
-`TypeScript` `Next.js` `Prisma` `PostgreSQL`
+Hippocrates is on npm: [![npm version](https://img.shields.io/npm/v/hippocrates-middleware?label=npm&color=1d4ed8)](https://www.npmjs.com/package/hippocrates-middleware) &nbsp; Live sites: [Finch](https://botfinch.vercel.app) and [Karang Taruna](https://karangtaruna-five.vercel.app)
 
 ## Open source
 
-I contribute to [**Luna**](https://github.com/miqdadbadjuber/luna), a local-first video downloader and AI clipper written in Python.
+I contribute to [**Luna**](https://github.com/miqdadbadjuber/luna), a local-first video downloader and AI clipper.
 
-- **Saved look presets for Studio.** Save a look once and apply it in any project. This was the headline feature of [v3.3.3](https://github.com/miqdadbadjuber/luna/releases/tag/v3.3.3).<br>[![Pull request 82 status](https://img.shields.io/github/pulls/detail/state/miqdadbadjuber/luna/82)](https://github.com/miqdadbadjuber/luna/pull/82)
-- **Safer job retries.** Two retries at the same moment no longer start duplicate workers.<br>[![Pull request 69 status](https://img.shields.io/github/pulls/detail/state/miqdadbadjuber/luna/69)](https://github.com/miqdadbadjuber/luna/pull/69)
-- **Cleanup after failed exports.** Temporary and placeholder files are removed when an export errors out.<br>[![Pull request 56 status](https://img.shields.io/github/pulls/detail/state/miqdadbadjuber/luna/56)](https://github.com/miqdadbadjuber/luna/pull/56)
-- **No lost clips on name clashes.** Keeps both results when two jobs are given the same workspace name.<br>[![Pull request 85 status](https://img.shields.io/github/pulls/detail/state/miqdadbadjuber/luna/85)](https://github.com/miqdadbadjuber/luna/pull/85)
+- [![Pull request 82 status](https://img.shields.io/github/pulls/detail/state/miqdadbadjuber/luna/82?label=%2382)](https://github.com/miqdadbadjuber/luna/pull/82) **Saved look presets.** Save a look once, apply it in any project. The headline feature of [v3.3.3](https://github.com/miqdadbadjuber/luna/releases/tag/v3.3.3).
+- [![Pull request 69 status](https://img.shields.io/github/pulls/detail/state/miqdadbadjuber/luna/69?label=%2369)](https://github.com/miqdadbadjuber/luna/pull/69) **Safer job retries.** Two retries at the same moment no longer start duplicate workers.
+- [![Pull request 56 status](https://img.shields.io/github/pulls/detail/state/miqdadbadjuber/luna/56?label=%2356)](https://github.com/miqdadbadjuber/luna/pull/56) **Cleanup after failed exports.** Temporary and placeholder files are removed on errors.
+- [![Pull request 85 status](https://img.shields.io/github/pulls/detail/state/miqdadbadjuber/luna/85?label=%2385)](https://github.com/miqdadbadjuber/luna/pull/85) **No lost clips on name clashes.** Keeps both results when two jobs get the same workspace name.
 
-[All my pull requests to Luna](https://github.com/miqdadbadjuber/luna/pulls?q=is%3Apr+author%3Aachmdfzn)
-
-## Tools I work with
-
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-333333?style=flat-square&logo=nextdotjs&logoColor=white) ![React](https://img.shields.io/badge/React-087EA4?style=flat-square&logo=react&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0E7490?style=flat-square&logo=tailwindcss&logoColor=white) ![Three.js](https://img.shields.io/badge/Three.js-333333?style=flat-square&logo=threedotjs&logoColor=white) ![Remotion](https://img.shields.io/badge/Remotion-0B84F3?style=flat-square) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-B91C1C?style=flat-square&logo=redis&logoColor=white) ![Vitest](https://img.shields.io/badge/Vitest-4D7C0F?style=flat-square&logo=vitest&logoColor=white)
-
-## Get in touch
-
-Find me on GitHub at [@achmdfzn](https://github.com/achmdfzn). For anything about a project, open an issue in its repository.
+[See all my pull requests to Luna](https://github.com/miqdadbadjuber/luna/pulls?q=is%3Apr+author%3Aachmdfzn)
